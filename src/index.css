@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Inter:wght@400;500;600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fredoka", sans-serif;
+  
+  --color-brand-primary: #FFB347; /* Energetic Orange/Yellow */
+  --color-brand-secondary: #4BA3E3; /* Sky Blue */
+  --color-brand-accent: #FF8BA7; /* Soft Pink / Accent */
+  --color-brand-warm: #C1E1C1; /* Soft Mint Green */
+  --color-brand-cream: #FFF9E5; /* Light Creamy Yellow */
+  --color-brand-earth: #FF6B6B; /* Coral / Warmish Accent */
+  --color-brand-deep: #2A3B4C; /* Darker Blue (for text readability) */
+  --color-bg-main: #FFFFFF; /* Pure White for clarity */
+  --color-text-main: #2D3436; /* Soft Dark Gray */
+}
+
+@layer base {
+  body {
+    @apply font-sans text-text-main bg-bg-main;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-text-main;
+  }
+}
+
+.bg-dot-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgba(255, 179, 71, 0.15) 1px, transparent 0);
+  background-size: 24px 24px;
+}
